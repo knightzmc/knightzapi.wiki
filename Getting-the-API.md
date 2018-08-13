@@ -13,6 +13,10 @@ KnightzAPI uses [Maven](https://maven.apache.org/), a Dependency Management syst
 <dependencies>
   ...
   <dependency> 
-  <groupId>uk.knightz.knightzapi</groupId>
- <artifactId>artifact</artifactId>
+    <groupId>uk.knightz.knightzapi</groupId>
+    <artifactId>artifact</artifactId>
+    <version>1.0.8-RELEASE</version>
+  </dependency>
+  ...
+<dependencies>
 ```
