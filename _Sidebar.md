@@ -1,1 +1,2 @@
-### POST - The Web Based Cross-Server Communication API
+### POST
+The Web Based Cross-Server Communication API
