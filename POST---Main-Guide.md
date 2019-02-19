@@ -9,4 +9,4 @@ When you first start POST on your server, it generates a public and private RSA 
 
 ### Get Started
 
-A full Wiki is coming soon, as the API is currently only in beta. For now, take a look at the [Javadocs](https://knightzmc.github.io/knightzapi/apidocs/overview-summary.html).
+A full Wiki is coming soon, as the API is currently only in beta. For now, take a look at the [Javadocs](https://knightzmc.github.io/knightzapi/overview-summary.html).
