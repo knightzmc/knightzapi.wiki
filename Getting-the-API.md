@@ -9,7 +9,7 @@ KnightzAPI uses [Gradle](https://gradle.org/), a Dependency Management system th
 ```
 maven {
         name = 'knightzapi'
-        url = 'http://167.99.200.16:8081/repository/maven-public/'
+        url = 'https://maven-repository-232421.appspot.com'
 		 credentials {
             username 'user'
             password 'user'
@@ -18,7 +18,7 @@ maven {
 
 <repository>
 		<name>knightzapi</name>
-		<url>http://167.99.200.16:8081/repository/maven-public/</url>
+		<url>https://maven-repository-232421.appspot.com</url>
 </repository>
 ```
 
