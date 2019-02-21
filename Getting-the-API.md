@@ -3,7 +3,7 @@
 ***
 KnightzAPI uses [Gradle](https://gradle.org/), a Dependency Management system that makes getting the API, and its dependencies much easier.
 
-**Follow these simple steps to get the API**
+**Follow these simple steps to get the API** (KnightzAPI's repository enforces a username and password even for reading artifacts, so the extra details are necessary)
 1. Add this repository to your pom.xml or build.gradle
 
 ```
@@ -19,6 +19,15 @@ maven {
 		<name>knightzapi</name>
 		<url>https://maven-repository-232421.appspot.com</url>
 </repository>
+```
+
+Maven is a bit trickier and requires an extra step. Go to your {USER_HOME}\.m2\settings.xml and add the following
+```
+<server>
+  <id>knightzapi</id>
+  <username>user</username>
+  <password>user</password>
+</server>
 ```
 
 
