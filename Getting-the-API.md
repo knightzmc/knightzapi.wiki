@@ -7,14 +7,13 @@ KnightzAPI uses [Gradle](https://gradle.org/), a Dependency Management system th
 1. Add this repository to your pom.xml or build.gradle
 
 ```
-maven {
-        name = 'knightzapi'
-        url = 'https://maven-repository-232421.appspot.com'
-		 credentials {
-            username 'user'
-            password 'user'
-        }
+maven {                                                                          
+    url = 'https://maven-repository-232421.appspot.com/repository/maven-snapshots
+    credentials {
+        username 'user'
+        password 'user'
     }
+}
 
 <repository>
 		<name>knightzapi</name>
